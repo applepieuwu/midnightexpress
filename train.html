@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midnight Express</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'VT323', monospace;
+    background:url('https://i.pinimg.com/originals/64/d5/17/64d51720139c813946ca597033215585.gif') center center fixed;
+    background-size:cover;
+    color:#fff;
+    min-height:100vh;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(2px);
+    padding:40px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+header{
+    text-align:center;
+    border:3px solid #ffffff;
+    background:rgba(0,0,0,0.65);
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 0 15px rgba(255,255,255,0.4);
+}
+
+header h1{
+    font-size:4rem;
+    letter-spacing:4px;
+}
+
+header p{
+    font-size:1.5rem;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:20px;
+}
+
+.box{
+    border:3px solid white;
+    background:rgba(0,0,0,0.65);
+    padding:15px;
+    box-shadow:0 0 10px rgba(255,255,255,0.2);
+}
+
+.box h2{
+    margin-bottom:10px;
+    border-bottom:2px dashed white;
+    padding-bottom:5px;
+    font-size:2rem;
+}
+
+.schedule{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.train{
+    border:2px dashed white;
+    padding:10px;
+}
+
+.train span{
+    float:right;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(120px,1fr));
+    gap:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:100px;
+    object-fit:cover;
+    border:2px solid white;
+}
+
+.marquee{
+    margin-top:20px;
+    border:2px solid white;
+    background:black;
+    padding:8px;
+    font-size:1.5rem;
+}
+
+footer{
+    margin-top:25px;
+    text-align:center;
+    border:3px solid white;
+    background:rgba(0,0,0,0.65);
+    padding:15px;
+}
+
+@media(max-width:800px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    header h1{
+        font-size:3rem;
+    }
+}
+
+header{
+    text-align:center;
+    border:3px solid #ffffff;
+    background:rgba(0,0,0,0.65);
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 0 15px rgba(255,255,255,0.4);
+}
+
+
+header{
+    position:relative;
+    overflow:hidden;
+    border:3px solid white;
+    margin-bottom:25px;
+    box-shadow:0 0 15px rgba(255,255,255,0.4);
+    padding:0;
+    background:none;
+}
+.header-banner{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    display:block;
+}
+
+.header-text{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:rgba(0,0,0,0.35);
+    text-shadow:2px 2px 4px black;
+}
+
+.header-text h1{
+    font-size:4rem;
+    letter-spacing:4px;
+}
+
+.header-text p{
+    font-size:1.5rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+<header>
+
+    <img class="header-banner" src="https://i.pinimg.com/1200x/fa/8a/3c/fa8a3ca40a8368da599ff12f176fb7c5.jpg" alt="Header Banner">
+
+    <div class="header-text">
+        <h1>MIDNIGHT EXPRESS</h1>
+        <p>Retro Railway Terminal • Est. 1987</p>
+    </div>
+
+</header>
+
+<div class="grid">
+
+<div class="box">
+    <h2>Station Info</h2>
+    <p>
+        Welcome aboard the Midnight Express.
+        A nostalgic train station drifting through endless pixel nights,
+        glowing signals, and distant city lights.
+    </p>
+
+    <br>
+
+    <h2>Train Schedule</h2>
+
+    <div class="schedule">
+        <div class="train">Night Express <span>22:15</span></div>
+        <div class="train">Coastal Line <span>23:40</span></div>
+        <div class="train">Dreamliner <span>00:30</span></div>
+        <div class="train">Moonlight Route <span>02:05</span></div>
+    </div>
+</div>
+
+<div class="box">
+    <h2>Platform Journal</h2>
+
+    <p>
+        The rain taps softly against the windows as another train
+        disappears into the darkness. Neon signs flicker above empty
+        platforms, and the station clock continues its endless journey.
+        Every ticket tells a story. Every departure begins a new one.
+    </p>
+
+    <br>
+
+    <h2>Photo Collection</h2>
+
+    <div class="gallery">
+        <img src="https://64.media.tumblr.com/255f47ddba0e42a0379d9ceb428eca69/83084070d10806b9-b4/s400x600/5a3e3b218de70b1e493ccff3ef223843ef6c0d1c.gifv">
+        <img src="https://64.media.tumblr.com/d6ee18e22b8e555b26ddab2e218f7aa5/83084070d10806b9-30/s400x600/69a35a031ace16860376e41838fb82ddf1f4017d.gifv">
+        <img src="https://64.media.tumblr.com/d863befdff8eb02440445a3e7485737d/83084070d10806b9-09/s400x600/8a088c05bb475370d9f520c17ce0b29ef8994ef3.gifv">
+        <img src="https://64.media.tumblr.com/6c55beefb848b5e4606ecee25a62ba21/83084070d10806b9-6b/s400x600/8a0000c42960475ac936aba39ef1b40a9d6bd0d4.gifv">
+        <img src="https://64.media.tumblr.com/45ffe7846e240c90b99ef1ac53ed0638/83084070d10806b9-13/s400x600/1f34387e64f024e12c640aaffa27ec6fb2fb1a55.gifv">
+        <img src="https://64.media.tumblr.com/5d70e8e67abb1bd324b8c7f6ab0d9c84/83084070d10806b9-dd/s400x600/9ddc29a06e450afbab73eec46120719d35836647.gifv">
+        <img src="https://64.media.tumblr.com/1b95249afd9c117d83efd617e8571eed/7610229ae39dc7fe-1b/s400x600/c08ad2e44348529b07f8ab434e0a35af52160a86.gifv">
+        <img src="https://64.media.tumblr.com/44053b721bd3960d3ca2ce7b4cc9f7c6/7610229ae39dc7fe-2e/s400x600/b683b88e71be1c8a12830da166f4d465a88a6163.gifv">
+        <img src="https://64.media.tumblr.com/3053b9813e6ec136e308339b11792b87/83084070d10806b9-f8/s400x600/f7e5f8c9cdf69a91a68af4303c903b773e434240.gifv">
+        <img src="https://64.media.tumblr.com/37aa2472dbb50515fad164a83780fc71/0824cb91c59d1b06-0d/s400x600/22cb35c380fa1547c57ec1be6f46f14c243a50b1.gifv">
+    </div>
+
+</div>
+
+</div>
+
+<div class="marquee">
+    <marquee scrollamount="8">
+        🚂 NEXT ARRIVAL: MIDNIGHT EXPRESS • PLATFORM 3 • PLEASE STAND BEHIND THE YELLOW LINE • SAFE TRAVELS •
+    </marquee>
+</div>
+
+<footer>
+    © 1998 MIDNIGHT EXPRESS TERMINAL • BEST VIEWED AT NIGHT 🌙
+</footer>
+
+</div>
+
+</div>
+
+</body>
+</html>
